@@ -11,8 +11,14 @@
             #endregion
 
             #region Question 02
-            Console.WriteLine(book.copiesInStock);
+            //Console.WriteLine(book.copiesInStock);
             #endregion
+
+            #region Question 03
+            book.Title = "Clean Code";
+            Console.WriteLine(book.Title);
+            #endregion
+
         }
     }
 }
