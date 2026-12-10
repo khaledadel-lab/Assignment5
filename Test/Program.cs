@@ -44,9 +44,21 @@
             #endregion
 
             #region Question 08
-            string genreText = "Science";
-            Genre parsedGenre = (Genre)Enum.Parse(typeof(Genre), genreText);
-            Console.WriteLine(parsedGenre);
+            //string genreText = "Science";
+            //Genre parsedGenre = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Console.WriteLine(parsedGenre);
+            #endregion
+
+            #region Question 09
+            string invalidGenreText = "Mystery";
+            if (Enum.TryParse(invalidGenreText, out Genre tryParsedGenre))
+            {
+                Console.WriteLine(tryParsedGenre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
             #endregion
         }
     }
