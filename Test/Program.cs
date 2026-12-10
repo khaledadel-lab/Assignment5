@@ -7,7 +7,11 @@
             Book book = new Book();
 
             #region Question 01
-            Console.WriteLine("Compile-Time Error: 'Book.password' is inaccessible due to its protection level (private).");
+            //Console.WriteLine("Compile-Time Error: 'Book.password' is inaccessible due to its protection level (private).");
+            #endregion
+
+            #region Question 02
+            Console.WriteLine(book.copiesInStock);
             #endregion
         }
     }
