@@ -15,8 +15,13 @@
             #endregion
 
             #region Question 03
-            book.Title = "Clean Code";
-            Console.WriteLine(book.Title);
+            //book.Title = "Clean Code";
+            //Console.WriteLine(book.Title);
+            #endregion
+
+            #region Question 04
+            book.BookGenre = Genre.Science;
+            Console.WriteLine(book.BookGenre);
             #endregion
 
         }
