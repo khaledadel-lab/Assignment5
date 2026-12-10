@@ -26,9 +26,15 @@
 
 
             #region Question 05
-            Console.WriteLine((int)Genre.Fiction);
-            Console.WriteLine((int)Genre.NonFiction);
-            Console.WriteLine((int)Genre.Science);
+            //Console.WriteLine((int)Genre.Fiction);
+            //Console.WriteLine((int)Genre.NonFiction);
+            //Console.WriteLine((int)Genre.Science);
+            #endregion
+
+            #region Question 06
+            int genreNumber = 1;
+            Genre castedGenre = (Genre)genreNumber;
+            Console.WriteLine(castedGenre);
             #endregion
         }
     }
