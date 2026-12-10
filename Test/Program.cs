@@ -32,9 +32,15 @@
             #endregion
 
             #region Question 06
-            int genreNumber = 1;
-            Genre castedGenre = (Genre)genreNumber;
-            Console.WriteLine(castedGenre);
+            //int genreNumber = 1;
+            //Genre castedGenre = (Genre)genreNumber;
+            //Console.WriteLine(castedGenre);
+            #endregion
+
+            #region Question 07
+            Genre genre = Genre.Fiction;
+            string genreString = genre.ToString();
+            Console.WriteLine(genreString);
             #endregion
         }
     }
