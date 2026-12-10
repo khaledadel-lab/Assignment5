@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Book book = new Book();
+
+            #region Question 01
+            Console.WriteLine("Compile-Time Error: 'Book.password' is inaccessible due to its protection level (private).");
+            #endregion
         }
     }
 }
