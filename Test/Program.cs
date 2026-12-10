@@ -38,9 +38,15 @@
             #endregion
 
             #region Question 07
-            Genre genre = Genre.Fiction;
-            string genreString = genre.ToString();
-            Console.WriteLine(genreString);
+            //Genre genre = Genre.Fiction;
+            //string genreString = genre.ToString();
+            //Console.WriteLine(genreString);
+            #endregion
+
+            #region Question 08
+            string genreText = "Science";
+            Genre parsedGenre = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine(parsedGenre);
             #endregion
         }
     }
